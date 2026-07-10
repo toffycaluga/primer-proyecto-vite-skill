@@ -1,0 +1,48 @@
+.contenedor{
+  min-height: 100dvh;
+  padding: 4rem 2rem; 
+  text-align: center;
+  background-color: #e6e4d6;
+  color: #2c3e50;
+}
+
+h1{
+  color:#2c3e50;
+  font-size:2rem;
+  margin-bottom: 1.5rem;
+}
+
+h1 span{
+  color: #0088ff;
+}
+.descripcion{
+  font-size: 1.2 ;
+  margin-bottom: 3rem;
+  color: #5f6b76;
+}
+
+.tarjeta{
+  max-width: 750px;
+  margin:0 auto;
+}
+
+h2{
+  font-size: 2.5rem;
+  color:#16a085;
+  margin-bottom: 2rem;;
+}
+
+.lista-tareas{
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.lista-tareas li{
+  background-color: #eef3f5;
+  margin-bottom: 1rem;
+  padding: 1rem 1.5rem;
+  font-size: 1.5rem;
+  border-radius: 8px;
+  text-align:left
+}
