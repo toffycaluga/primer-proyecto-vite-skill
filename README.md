@@ -28,4 +28,4 @@ La lista se guarda en un arreglo de JavaScript y se muestra dinámicamente en pa
 
 ## Autor
 
-⌨️ con ❤️  por[Abraham Lillo](https://github.com/toffycaluga)
+⌨️ con ❤️  por[Abraham Lillo](https://github.com/toffycaluga)# primer-proyecto-vite-skill
